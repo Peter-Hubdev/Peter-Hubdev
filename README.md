@@ -1,173 +1,109 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Pedro Cardoso Barbosa" />
+  <img src="./assets/header_investigativo.svg" alt="Pedro Cardoso Barbosa — Systems Analysis and Development, CEUB" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=18&duration=3200&pause=900&color=7CFC7C&center=true&vCenter=true&width=660&height=40&lines=%3E+CAMCORDER+ONLINE...;%3E+NIGHT+VISION+ENGAGED;%3E+SUBJECT%3A+SAD+STUDENT+%40+CEUB;%3E+FOCUS%3A+DATABASES+%2F+DATA+SECURITY;%3E+BATTERY+LOW.+KEEP+MOVING." alt="typing" />
+  <a href="#case-summary">Summary</a> ·
+  <a href="#active-coursework">Coursework</a> ·
+  <a href="#evidence-projects">Projects</a> ·
+  <a href="#toolkit">Toolkit</a> ·
+  <a href="#contact">Contact</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%E2%97%8F%20REC-7a0c0c?style=flat-square&labelColor=020402" />
-  <img src="https://img.shields.io/badge/NIGHT%20VISION-ON-0b1f0b?style=flat-square&labelColor=020402&color=2b8a2b" />
-  <img src="https://img.shields.io/badge/COURSE-SAD-0b1f0b?style=flat-square&labelColor=020402&color=2b8a2b" />
-  <img src="https://img.shields.io/badge/FOCUS-DATABASES-0b1f0b?style=flat-square&labelColor=020402&color=3fae3f" />
-  <img src="https://img.shields.io/badge/INTEREST-DATA%20SECURITY-0b1f0b?style=flat-square&labelColor=020402&color=7a0c0c" />
-  <img src="https://img.shields.io/badge/GOAL-WEB%20DESIGN%20%26%20GAMES-0b1f0b?style=flat-square&labelColor=020402&color=2b8a2b" />
-</p>
-
-<p align="center">
-  <a href="#file-01-about">FILE 01</a> ·
-  <a href="#file-02-education">FILE 02</a> ·
-  <a href="#file-03-current-courses">FILE 03</a> ·
-  <a href="#file-04-academic-projects">FILE 04</a> ·
-  <a href="#file-05-technical-skills">FILE 05</a> ·
-  <a href="#file-06-languages">FILE 06</a> ·
-  <a href="#file-07-contact">FILE 07</a>
-</p>
+## Case Summary
 
 ```text
-┌──────────────────────────────────────────────────────────┐
-│ ● REC  [NV]                      ▮▮▮▯  BATTERY  ~75%     │
-│                                                          │
-│   PATIENT ..... PEDRO CARDOSO BARBOSA                    │
-│   STATUS ...... ACTIVE / STUDYING                        │
-│   LOCATION .... BRASÍLIA, DF                             │
-│   WARD ........ SAD @ CEUB                               │
-│                                                          │
-│   [ SPARE BATTERIES: ENOUGH FOR NOW ]                    │
-└──────────────────────────────────────────────────────────┘
+SUBJECT ....... Pedro Cardoso Barbosa
+PROGRAM ....... Systems Analysis and Development (SAD) · CEUB · in progress
+FOCUS ......... Databases · Requirements Engineering · Interface Development
+DIRECTION ..... Database security · AI-assisted development (vibe-coding)
+LONG-TERM ..... Web design · Game programming
+LANGUAGES ..... Portuguese (native) · English (intermediate) · Spanish (basic) · French (basic)
 ```
 
----
-
-## FILE 01: ABOUT
-
-```text
-> DOCUMENT: PERSONAL_NOTES.TXT
-> FOUND IN: ADMINISTRATION BLOCK
-```
-
-Systems Analysis and Development (SAD) student focused on **databases**, **requirements engineering**, and **interface development**. I enjoy combining the technical side (modeling, SQL, programming) with the user experience side (research, prototyping, accessibility).
-
-**Career direction:** database security, AI-assisted development (vibe-coding) and, in the long run, web design and game programming.
+I connect the technical side (modeling, SQL, programming) with the user side (research, prototyping, accessibility).
 
 ---
 
-## FILE 02: EDUCATION
+## Active Coursework
 
-| PROGRAM | INSTITUTION | STATUS |
-|---|---|---|
-| Systems Analysis and Development (SAD) | CEUB | `● IN PROGRESS` |
-
----
-
-## FILE 03: CURRENT COURSES
-
-| WARD | WHAT I'M LEARNING AND APPLYING |
+| Course | Applied topics |
 |---|---|
-| **Databases 2** | SQL in Oracle (DDL and DML), joins, views, procedures, functions, audit triggers, exception handling, data dictionary and metadata |
-| **Interface Development** | JavaScript, DOM manipulation, events, data input, conditionals, and hands-on labs with GitHub version control |
-| **Computer Networks** | Networking fundamentals, including mobile networks and 5G in Brazil (frequencies, spectrum auction, OFDMA and MIMO) |
-| **Requirements Engineering** | 5W2H, process modeling in BPMN (AS-IS and TO-BE), use case specification, empathy map |
-| **Object-Oriented Programming** | Python with inheritance, abstract classes (ABC), class attributes and methods, module organization |
+| **Databases 2** | Oracle SQL (DDL/DML), joins, views, procedures, functions, audit triggers, exceptions, data dictionary |
+| **Interface Development** | JavaScript, DOM, events, conditionals, labs with Git/GitHub |
+| **Computer Networks** | Network fundamentals, 5G in Brazil (spectrum auction, OFDMA, MIMO) |
+| **Requirements Engineering** | 5W2H, BPMN (AS-IS/TO-BE), use cases, empathy map |
+| **Object-Oriented Programming** | Python, inheritance, abstract classes (ABC), modules |
 
 ---
 
-## FILE 04: ACADEMIC PROJECTS
+## Evidence: Projects
 
-### `[RECORDING 01]` Needs Assessment and Requirements Engineering for Clinic Management
-Group project (Systems Analysis and Design course) for a multidisciplinary medical clinic, covering reception, consultation, and billing.
-- Planning with **5W2H**
-- **BPMN** modeling of the current flow (AS-IS) and the proposed automated flow (TO-BE)
-- **Tools:** Bizagi Modeler, Astah/Draw.io, Figma
+<details>
+<summary><b>EXHIBIT A</b> · Requirements Engineering for Clinic Management <code>5W2H · BPMN · Figma</code></summary>
+<br>
 
-### `[RECORDING 02]` UX/UI Analysis of the gov.br Portal (Design Thinking)
-Group project that walks through the full Design Thinking cycle on the gov.br portal.
-- Research, problem definition, **personas**, and **user journeys**
-- Ideation and selection of the "Simplified Alternative Login" solution
-- **Two-version prototype**, with an evolving accessibility bar (A-/A+, high contrast, and VLibras)
-- **Usability test** plan with defined tasks and Markdown documentation on GitHub
+Group project for a multidisciplinary clinic (reception, consultation, billing). Planning with 5W2H, BPMN models of the current (AS-IS) and automated (TO-BE) flows. Tools: Bizagi Modeler, Astah/Draw.io, Figma.
+</details>
 
-### `[RECORDING 03]` Orders Database in Oracle (BD Pedido)
-Series of activities on a physical model with customers, orders, products, salespeople, and inventory, developed in SQL Developer.
-- Queries with **joins** and INSERT and UPDATE operations
-- **Inventory view** that handles inconsistent data and null values
-- **Audit trigger** that logs inserts, updates, and deletes to a log table (with sequence)
-- **Procedure and function** for email validation with exception handling
+<details>
+<summary><b>EXHIBIT B</b> · UX/UI Analysis of gov.br <code>Design Thinking · Accessibility</code></summary>
+<br>
 
-### `[RECORDING 04]` Object-Oriented Programming in Python
-Practical exams modeling class hierarchies.
-- Inheritance and **abstract classes** with the `abc` module
-- Class attributes and methods, such as counting instantiated objects
-- Separation between the class module and the main program
+Full Design Thinking cycle: research, personas, user journeys, ideation. Selected solution: "Simplified Alternative Login". Two-version prototype with an evolving accessibility bar (A-/A+, high contrast, VLibras), usability test plan and Markdown documentation on GitHub.
+</details>
 
-### `[RECORDING 05]` Web Development with HTML and CSS
-Websites built in the Web Systems Development course.
-- Semantic HTML with lists, tables, forms, and images
-- CSS with selectors, box model, **Flexbox**, **Grid**, positioning, and responsiveness
+<details>
+<summary><b>EXHIBIT C</b> · Orders Database, Oracle (BD Pedido) <code>SQL · PL/SQL</code></summary>
+<br>
 
-### `[RECORDING 06]` Requirements and Usability of a Library System
-- **Empathy map** of the "Student" actor (book reservations, group study rooms, and renewals)
-- **Use case specification** from a standardized form
+Physical model with customers, orders, products, salespeople and inventory in SQL Developer. Joins, INSERT/UPDATE, an inventory view handling nulls and inconsistent data, an audit trigger logging inserts/updates/deletes to a log table (with sequence), and a procedure plus function for email validation with exception handling.
+</details>
+
+<details>
+<summary><b>EXHIBIT D</b> · Object-Oriented Programming in Python <code>Python · abc</code></summary>
+<br>
+
+Practical exams modeling class hierarchies: inheritance, abstract classes with `abc`, class attributes and methods (e.g. counting instances), and separation between class module and main program.
+</details>
+
+<details>
+<summary><b>EXHIBIT E</b> · Web Development with HTML and CSS <code>HTML · CSS</code></summary>
+<br>
+
+Sites for the Web Systems Development course: semantic HTML (lists, tables, forms, images); CSS selectors, box model, Flexbox, Grid, positioning, responsiveness.
+</details>
+
+<details>
+<summary><b>EXHIBIT F</b> · Library System Requirements <code>Empathy map · Use cases</code></summary>
+<br>
+
+Empathy map of the "Student" actor (book reservations, group study rooms, renewals) and a use case specification from a standardized form.
+</details>
 
 ---
 
-## FILE 05: TECHNICAL SKILLS
+## Toolkit
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="46" height="46" alt="HTML" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="46" height="46" alt="CSS" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="46" height="46" alt="JavaScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="46" height="46" alt="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="46" height="46" alt="Java" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg" width="46" height="46" alt="Markdown" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" width="46" height="46" alt="PyCharm" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="46" height="46" alt="PostgreSQL" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Oracle%20SQL%20Developer-020402?style=for-the-badge&logo=oracle&logoColor=7CFC7C" alt="SQL Developer" />
-  <img src="https://img.shields.io/badge/brModelo-020402?style=for-the-badge&labelColor=020402&color=2b8a2b" alt="brModelo" />
-  <img src="https://img.shields.io/badge/UML-020402?style=for-the-badge&labelColor=020402&color=7a0c0c" alt="UML" />
-</p>
-
-| AREA | TECHNOLOGIES AND PRACTICES |
+| Area | Stack |
 |---|---|
-| **Languages** | Python, Java, JavaScript, SQL, HTML, CSS |
-| **Databases** | Oracle (SQL Developer), PostgreSQL, modeling with brModelo |
-| **Modeling and requirements** | UML, BPMN, use cases, 5W2H, empathy map |
-| **UX/UI** | Design Thinking, personas, journeys, prototyping, accessibility |
-| **Tools** | Git/GitHub, VS Code, PyCharm, Markdown |
-
-### CAMCORDER FOOTAGE: GITHUB STATS
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Peter-Hubdev&layout=compact&langs_count=8&theme=dark&card_width=600&bg_color=020402&title_color=7CFC7C&text_color=5fd35f&border_color=1f5f1f" alt="Most used languages" />
-</p>
+| Languages | Python · Java · JavaScript · SQL · HTML · CSS |
+| Databases | Oracle (SQL Developer) · PostgreSQL · brModelo |
+| Modeling | UML · BPMN · use cases · 5W2H · empathy map |
+| UX/UI | Design Thinking · personas · journeys · prototyping · accessibility |
+| Tools | Git/GitHub · VS Code · PyCharm · Markdown |
 
 ---
 
-## FILE 06: LANGUAGES
+## Contact
 
-| LANGUAGE | LEVEL |
-|---|---|
-| Portuguese | Native |
-| English | Intermediate |
-| Spanish | Basic |
-| French | Basic |
-
----
-
-## FILE 07: CONTACT
-
-```text
-> TRANSMISSION CHANNEL OPEN
-> SIGNAL STRENGTH: STABLE
-```
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/"><img src="https://img.shields.io/badge/LinkedIn-020402?style=for-the-badge&logo=linkedin&logoColor=7CFC7C" alt="LinkedIn" /></a>
-  <a href="mailto:pedrocbarbosa27@gmail.com"><img src="https://img.shields.io/badge/E--mail-020402?style=for-the-badge&logo=gmail&logoColor=7CFC7C" alt="E-mail" /></a>
-  <a href="https://github.com/Peter-Hubdev"><img src="https://img.shields.io/badge/GitHub-020402?style=for-the-badge&logo=github&logoColor=7CFC7C" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/pcb_11io/"><img src="https://img.shields.io/badge/Instagram-020402?style=for-the-badge&logo=instagram&logoColor=7CFC7C" alt="Instagram" /></a>
+<p>
+  <a href="https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/"><img src="https://img.shields.io/badge/LinkedIn-0c1512?style=flat-square&logo=linkedin&logoColor=e0a93b" alt="LinkedIn" /></a>
+  <a href="mailto:pedrocbarbosa27@gmail.com"><img src="https://img.shields.io/badge/E--mail-0c1512?style=flat-square&logo=gmail&logoColor=e0a93b" alt="E-mail" /></a>
+  <a href="https://github.com/Peter-Hubdev"><img src="https://img.shields.io/badge/GitHub-0c1512?style=flat-square&logo=github&logoColor=e0a93b" alt="GitHub" /></a>
+  <a href="https://www.instagram.com/pcb_11io/"><img src="https://img.shields.io/badge/Instagram-0c1512?style=flat-square&logo=instagram&logoColor=e0a93b" alt="Instagram" /></a>
 </p>
 
 ```text
-■ RECORDING SAVED                          ▮▮▮▯ BATTERY OK
+■ END OF FILE
 ```
-
-<p align="center">
-  <img src="./assets/footer.svg" alt="footer" />
-</p>
