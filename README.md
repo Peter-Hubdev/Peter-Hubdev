@@ -1,136 +1,118 @@
 <p align="center">
-  <img src="assets/bioshock-header.svg" alt="Pedro Cardoso Barbosa — Welcome to Rapture" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=18&duration=3000&pause=900&color=E3C27A&center=true&vCenter=true&width=760&lines=PROPERTY+OF+THE+RAPTURE+ACADEMY;SYSTEMS+ANALYSIS+%26+DEVELOPMENT;DATABASES+%7C+INTERFACES+%7C+REQUIREMENTS;BUILDING+A+BETTER+CITY%2C+ONE+COMMIT+AT+A+TIME" alt="Typing title" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/COURSE-ADS-12383a?style=for-the-badge&labelColor=091a1a&color=d6b260" alt="Course" />
-  <img src="https://img.shields.io/badge/FOCUS-Databases-12383a?style=for-the-badge&labelColor=091a1a&color=9ed7cc" alt="Focus" />
-  <img src="https://img.shields.io/badge/INTEREST-Security-12383a?style=for-the-badge&labelColor=091a1a&color=b9a46d" alt="Interest" />
-  <img src="https://img.shields.io/badge/STATUS-Under%20Construction-c58b35?style=for-the-badge&labelColor=091a1a" alt="Status" />
-</p>
-
-<p align="center">
-  <a href="#profile">Profile</a> ·
-  <a href="#education">Education</a> ·
-  <a href="#mission-log">Mission Log</a> ·
-  <a href="#technical-archive">Technical Archive</a> ·
-  <a href="#contact">Contact</a>
+  <img src="assets/header.svg" alt="Pedro Cardoso Barbosa, ADS, CEUB" width="100%" />
 </p>
 
 ```text
-┌──────────────────────────────────────────────────────────────┐
-│  RAPTURE ARCHIVE — CITIZEN RECORD                           │
-├──────────────────────────────────────────────────────────────┤
-│  NAME ........ Pedro Cardoso Barbosa                         │
-│  DIVISION .... Systems Analysis & Development                │
-│  LOCATION ... CEUB · Brasil                                  │
-│  SPECIALTY ... Databases · Requirements · Interfaces         │
-│  STATUS ...... LEARNING / BUILDING / IMPROVING               │
-└──────────────────────────────────────────────────────────────┘
+> IDENTIDADE ........... Pedro Cardoso Barbosa
+> CURSO ................ Análise e Desenvolvimento de Sistemas
+> INSTITUIÇÃO .......... CEUB
+> FOCO ................. banco de dados, requisitos, interfaces
+> DESTINO .............. web, jogos, segurança de dados
+> STATUS ............... em treinamento
 ```
 
-## Profile
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-Systems Analysis and Development student at **CEUB**, interested in **databases**, **requirements engineering**, and **interface development**. I enjoy combining business analysis, data modeling, SQL, programming, and interface design.
+## // IDENTIFICAÇÃO
 
-**Long-term direction:** database security, AI-assisted development, web design, and game programming.
+Sou estudante de Análise e Desenvolvimento de Sistemas no CEUB. Estou aprendendo a modelar dados, levantar requisitos e construir interfaces. Quero trabalhar com web e com jogos, e no momento estou tentando entender como um sistema guarda e protege informação de verdade.
 
-> *“A man chooses. A student learns. A developer commits.”*
+Fora da faculdade, gosto de desenhar e pintar, ler mangás, HQs e livros, jogar e ouvir música.
 
-## Education
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-| Program | Institution | Status |
-|---|---|---|
-| Systems Analysis and Development (ADS) | CEUB | In progress |
+## // IDIOMAS
 
-## Current Studies
-
-- **Databases 2:** Oracle SQL, DDL/DML, joins, views, procedures, functions, audit triggers, exception handling, and metadata.
-- **Interface Development:** JavaScript, DOM manipulation, events, forms, and Git/GitHub workflows.
-- **Computer Networks:** networking fundamentals, mobile networks, 5G, OFDMA, and MIMO.
-- **Requirements Engineering:** 5W2H, BPMN (AS-IS/TO-BE), use cases, and empathy maps.
-- **Object-Oriented Programming:** Python, inheritance, abstract classes, class attributes, and modules.
-
-## Mission Log
-
-### 01 · Clinic Management
-Group project for a multidisciplinary clinic covering reception, consultation, and billing.
-- Planning with **5W2H**.
-- **BPMN** modeling of AS-IS and TO-BE workflows.
-- Bizagi Modeler, Astah/Draw.io, and Figma.
-
-
-### 02 · Oracle Orders Database
-SQL-based activity modeled around customers, orders, products, salespeople, and inventory.
-- Joins, INSERT, and UPDATE operations.
-- Inventory view for inconsistent and null data.
-- Audit trigger for inserts, updates, and deletes.
-- Procedure and function for email validation.
-
-### 03 · Object-Oriented Programming in Python
-Class hierarchies built for practical assignments.
-- Inheritance and abstract classes.
-- Class attributes and instance counting.
-- Separation between class modules and main programs.
-
-### 04 · Web Development
-Semantic HTML and responsive CSS projects.
-- Lists, tables, forms, and images.
-- Box model, Flexbox, Grid, positioning, and responsiveness.
-
-### 05 · Library System
-- Empathy map for the student actor.
-- Use-case specification based on a standardized template.
-
-## Technical Archive
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-091a1a?style=for-the-badge&logo=python&logoColor=9ed7cc" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-091a1a?style=for-the-badge&logo=openjdk&logoColor=d6b260" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-091a1a?style=for-the-badge&logo=javascript&logoColor=d6b260" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-091a1a?style=for-the-badge&logo=html5&logoColor=c58b35" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-091a1a?style=for-the-badge&logo=css3&logoColor=9ed7cc" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SQL-091a1a?style=for-the-badge&logo=postgresql&logoColor=9ed7cc" alt="SQL" />
-  <img src="https://img.shields.io/badge/Oracle-091a1a?style=for-the-badge&logo=oracle&logoColor=d6b260" alt="Oracle" />
-  <img src="https://img.shields.io/badge/GitHub-091a1a?style=for-the-badge&logo=github&logoColor=f2dda2" alt="GitHub" />
-</p>
-
-| Area | Technologies and practices |
+| Idioma | Nível |
 |---|---|
-| Languages | Python, Java, JavaScript, SQL, HTML, CSS |
-| Databases | Oracle SQL Developer, PostgreSQL, brModelo |
-| Analysis | UML, BPMN, use cases, 5W2H, empathy maps |
-| UX/UI | Design Thinking, personas, journeys, prototyping, accessibility |
-| Tools | Git/GitHub, VS Code, PyCharm, Figma, Bizagi, Markdown |
+| Português | Fluente |
+| Inglês | Intermediário |
+| Espanhol | Básico |
+| Francês | Básico |
 
-### GitHub Telemetry
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Peter-Hubdev&layout=compact&langs_count=8&theme=dark&bg_color=091a1a&title_color=d6b260&text_color=f2dda2&border_color=12383a" alt="Most used languages" />
-</p>
-
-## Languages
-
-| Language | Level |
-|---|---|
-| Portuguese | Native |
-| English | Intermediate |
-| Spanish | Basic |
-| French | Basic |
-
-## Contact
+## // STACK EM USO
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/"><img src="https://img.shields.io/badge/LinkedIn-091a1a?style=for-the-badge&logo=linkedin&logoColor=9ed7cc" alt="LinkedIn" /></a>
-  <a href="mailto:pedrocbarbosa27@gmail.com"><img src="https://img.shields.io/badge/Email-091a1a?style=for-the-badge&logo=gmail&logoColor=d6b260" alt="Email" /></a>
-  <a href="https://github.com/Peter-Hubdev"><img src="https://img.shields.io/badge/GitHub-091a1a?style=for-the-badge&logo=github&logoColor=f2dda2" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/pcb_11io/"><img src="https://img.shields.io/badge/Instagram-091a1a?style=for-the-badge&logo=instagram&logoColor=b9a46d" alt="Instagram" /></a>
+  <img src="https://img.shields.io/badge/Python-00D4FF?style=flat-square&labelColor=0B0F14&logo=python&logoColor=00D4FF" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-FFB000?style=flat-square&labelColor=0B0F14&logo=openjdk&logoColor=FFB000" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-FFB000?style=flat-square&labelColor=0B0F14&logo=javascript&logoColor=FFB000" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML-00D4FF?style=flat-square&labelColor=0B0F14&logo=html5&logoColor=00D4FF" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-00D4FF?style=flat-square&labelColor=0B0F14&logo=css3&logoColor=00D4FF" alt="CSS" />
+  <img src="https://img.shields.io/badge/SQL-FF2E88?style=flat-square&labelColor=0B0F14" alt="SQL" />
+  <img src="https://img.shields.io/badge/Oracle-FF2E88?style=flat-square&labelColor=0B0F14&logo=oracle&logoColor=FF2E88" alt="Oracle" />
+  <img src="https://img.shields.io/badge/Git-FFB000?style=flat-square&labelColor=0B0F14&logo=git&logoColor=FFB000" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-00D4FF?style=flat-square&labelColor=0B0F14&logo=github&logoColor=00D4FF" alt="GitHub" />
 </p>
 
-<p align="center">
-  <img src="assets/bioshock-footer.svg" alt="End of transmission" />
+Uso Python e Java nas disciplinas de programação, JavaScript e HTML/CSS para interfaces, e SQL no Oracle com o SQL Developer. Modelo os sistemas com brModelo e diagramas UML.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## // EM ESTUDO AGORA
+
+- **Banco de Dados 2:** SQL no Oracle, com DDL, DML, joins, views, procedures, functions, triggers e consultas ao dicionário de dados.
+- **Desenvolvimento de Interfaces:** JavaScript, manipulação do DOM, eventos, formulários e o fluxo de trabalho com Git e GitHub.
+- **Redes de Computadores:** fundamentos de redes e redes móveis, como 5G, OFDMA e MIMO.
+- **Engenharia de Requisitos:** 5W2H, BPMN nos estados AS-IS e TO-BE, casos de uso e mapas de empatia.
+- **Programação Orientada a Objetos:** Python, herança, classes abstratas, atributos de classe e módulos.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## // PROJETOS E O QUE ELES ENSINARAM
+
+**01 · Clínica (em andamento)**
+Projeto em grupo para uma clínica multidisciplinar, cobrindo recepção, atendimento e faturamento. Usei 5W2H para planejar e BPMN para modelar o processo atual e o proposto.
+*Aprendizado:* um problema vago só vira requisito depois de mapear como o processo funciona hoje.
+
+**02 · Banco de Pedidos (Oracle)**
+Atividades sobre clientes, pedidos, produtos, vendedores e estoque. Fiz INSERT, UPDATE e consultas com joins, criei uma view para dados inconsistentes e nulos, um trigger de auditoria para inserções, alterações e exclusões, e uma procedure com função para validar e-mails.
+*Aprendizado:* como joins combinam tabelas e como um trigger registra automaticamente o que acontece em outra tabela.
+
+**03 · POO em Python**
+Hierarquias de classes para exercícios práticos, com herança, classes abstratas e contagem de instâncias por atributo de classe. Também separei as classes dos programas principais em módulos.
+*Aprendizado:* a diferença entre o que pertence à classe e o que pertence a cada objeto.
+
+**04 · Desenvolvimento Web**
+Projetos com HTML semântico e CSS responsivo: listas, tabelas, formulários, box model, Flexbox, Grid e posicionamento.
+*Aprendizado:* layout se resolve melhor entendendo o box model do que tentando ajustar pixel por pixel.
+
+**05 · Sistema de Biblioteca**
+Mapa de empatia do ator aluno e especificação de caso de uso seguindo um modelo padronizado.
+*Aprendizado:* escrever um caso de uso exige pensar no que o usuário faz, não só no que o sistema mostra.
+
+**06 · UX do gov.br (em andamento)**
+Projeto em grupo com Design Thinking para encontrar problemas de usabilidade no portal gov.br. Pesquisa, personas, jornadas e ideação estão prontas, e faltam as etapas finais.
+*Aprendizado:* o problema que a equipe acha que existe nem sempre é o que os usuários realmente enfrentam.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## // PRÓXIMOS PASSOS
+
+- Segurança em banco de dados: permissões, auditoria e boas práticas no Oracle.
+- Web design e interfaces mais elaboradas, com foco em acessibilidade.
+- Programação de jogos, começando pelos fundamentos de lógica e orientação a objetos.
+- Vibe coding: montar pequenos projetos com apoio de ferramentas de IA, mas entender cada trecho antes de aceitar.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## // REGISTRO
+
+<p align="left">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Peter-Hubdev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
 </p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## // CONTATO
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/"><img src="https://img.shields.io/badge/LinkedIn-00D4FF?style=flat-square&labelColor=0B0F14&logo=linkedin&logoColor=00D4FF" alt="LinkedIn" /></a>
+  <a href="mailto:pedrocbarbosa27@gmail.com"><img src="https://img.shields.io/badge/E--mail-FFB000?style=flat-square&labelColor=0B0F14&logo=gmail&logoColor=FFB000" alt="E-mail" /></a>
+  <a href="https://github.com/Peter-Hubdev"><img src="https://img.shields.io/badge/GitHub-FF2E88?style=flat-square&labelColor=0B0F14&logo=github&logoColor=FF2E88" alt="GitHub" /></a>
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+<p align="center"><sub><code>SISTEMA ONLINE</code></sub></p>
