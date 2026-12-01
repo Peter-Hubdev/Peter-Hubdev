@@ -63,32 +63,26 @@ Group project for a multidisciplinary clinic covering reception, consultation, a
 - **BPMN** modeling of AS-IS and TO-BE workflows.
 - Bizagi Modeler, Astah/Draw.io, and Figma.
 
-### 02 · gov.br Portal
-Full Design Thinking cycle applied to the gov.br portal.
-- Research, problem definition, personas, and user journeys.
-- “Simplified Alternative Login” concept.
-- Two prototype versions and an evolving accessibility feature set.
-- Usability-test plan and Markdown documentation.
 
-### 03 · Oracle Orders Database
+### 02 · Oracle Orders Database
 SQL-based activity modeled around customers, orders, products, salespeople, and inventory.
 - Joins, INSERT, and UPDATE operations.
 - Inventory view for inconsistent and null data.
 - Audit trigger for inserts, updates, and deletes.
 - Procedure and function for email validation.
 
-### 04 · Object-Oriented Programming in Python
+### 03 · Object-Oriented Programming in Python
 Class hierarchies built for practical assignments.
 - Inheritance and abstract classes.
 - Class attributes and instance counting.
 - Separation between class modules and main programs.
 
-### 05 · Web Development
+### 04 · Web Development
 Semantic HTML and responsive CSS projects.
 - Lists, tables, forms, and images.
 - Box model, Flexbox, Grid, positioning, and responsiveness.
 
-### 06 · Library System
+### 05 · Library System
 - Empathy map for the student actor.
 - Use-case specification based on a standardized template.
 
