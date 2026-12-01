@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,45:3b0764,75:7e22ce,100:06b6d4&height=230&section=header&text=PEDRO%20CARDOSO%20BARBOSA&fontColor=f0abfc&fontSize=38&fontAlignY=38&desc=SYSTEMS%20ANALYSIS%20%26%20DEVELOPMENT%20%7C%20NIGHT%20CITY%20BUILD%2001&descAlignY=60&descSize=15&animation=fadeIn" alt="Cyberpunk header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:7e22ce,100:06b6d4&height=220&section=header&text=PEDRO%20CARDOSO%20BARBOSA&fontColor=ffffff&fontSize=36&fontAlignY=35&animation=fadeIn" alt="Cyberpunk header" />
 </p>
 
 <p align="center">
