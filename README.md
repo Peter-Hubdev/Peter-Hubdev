@@ -1,140 +1,124 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:052e16,100:166534&height=220&section=header&text=Pedro%20Cardoso%20Barbosa&fontColor=e5e5e5&fontSize=44&fontAlign=50&fontAlignY=38&desc=Systems%20Analysis%20and%20Development%20Student%20%C2%B7%20CEUB&descColor=86efac&descAlignY=60&descSize=16&animation=fadeIn" alt="Pedro Cardoso Barbosa" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,45:3b0764,75:7e22ce,100:06b6d4&height=230&section=header&text=PEDRO%20CARDOSO%20BARBOSA&fontColor=f0abfc&fontSize=38&fontAlignY=38&desc=SYSTEMS%20ANALYSIS%20%26%20DEVELOPMENT%20%7C%20NIGHT%20CITY%20BUILD%2001&descAlignY=60&descSize=15&animation=fadeIn" alt="Cyberpunk header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=18&duration=3200&pause=900&color=22C55E&center=true&vCenter=true&width=620&lines=%E2%97%8F+REC+00%3A00%3A01;NIGHT+VISION%3A+ON;BATTERIES%3A+LOW+%28NEED+COFFEE%29;LOADING+PATIENT+FILE%3A+PEDRO+CARDOSO..." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=720&lines=%3E+SYSTEM+BOOT...+WELCOME%2C+NETRUNNER;%3E+ADS+STUDENT+%7C+DATABASES+%7C+INTERFACES;%3E+BUILDING+THE+FUTURE%2C+ONE+COMMIT+AT+A+TIME" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Course-SAD-166534?style=flat-square" />
-  <img src="https://img.shields.io/badge/Focus-Databases-0a0a0a?style=flat-square" />
-  <img src="https://img.shields.io/badge/Interest-Data%20Security-0a0a0a?style=flat-square" />
-  <img src="https://img.shields.io/badge/Goal-Web%20Design%20%26%20Games-0a0a0a?style=flat-square" />
+  <img src="https://img.shields.io/badge/COURSE-Systems%20Analysis%20%26%20Dev-7e22ce?style=for-the-badge&labelColor=090014" alt="Course" />
+  <img src="https://img.shields.io/badge/FOCUS-Databases-06b6d4?style=for-the-badge&labelColor=090014" alt="Focus" />
+  <img src="https://img.shields.io/badge/INTEREST-Data%20Security-ec4899?style=for-the-badge&labelColor=090014" alt="Interest" />
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-22c55e?style=for-the-badge&labelColor=090014" alt="Status" />
 </p>
 
 <p align="center">
-  <a href="#about">About</a> ·
-  <a href="#education">Education</a> ·
-  <a href="#current-courses">Courses</a> ·
-  <a href="#academic-projects">Projects</a> ·
-  <a href="#technical-skills">Skills</a> ·
-  <a href="#languages">Languages</a> ·
-  <a href="#contact">Contact</a>
+  <a href="#profile">PROFILE</a> ·
+  <a href="#education">EDUCATION</a> ·
+  <a href="#projects">PROJECTS</a> ·
+  <a href="#tech-stack">TECH STACK</a> ·
+  <a href="#contact">CONTACT</a>
 </p>
 
 ```text
- ┌──────────────────────────────────────────────┐
- │ ● REC                          [▮▮▮▯]  NV: ON │
- │                                              │
- │   SUBJECT ........ Pedro Cardoso Barbosa     │
- │   PROGRAM ........ Systems Analysis & Dev.   │
- │   LOCATION ....... CEUB                      │
- │   STATUS ......... Still alive. Still coding.│
- └──────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────┐
+│  ▰ NETRUNNER PROFILE                         CONNECTION: OK │
+├─────────────────────────────────────────────────────────────┤
+│  USER      Pedro Cardoso Barbosa                            │
+│  ROLE      ADS student / aspiring developer                 │
+│  BASE      CEUB · Brasília, Brazil                          │
+│  CURRENT   Learning, building, and shipping                  │
+└─────────────────────────────────────────────────────────────┘
 ```
 
----
+## `> PROFILE`
 
-## About
+Systems Analysis and Development (SAD/ADS) student at **CEUB**, interested in **databases**, **requirements engineering**, and **interface development**. I enjoy connecting analysis and design with hands-on work in SQL, programming, and the web.
 
-Systems Analysis and Development (SAD) student focused on **databases**, **requirements engineering**, and **interface development**. I enjoy combining the technical side (modeling, SQL, programming) with the user experience side (research, prototyping, accessibility).
+**Long-term direction:** database security, AI-assisted development, web design, and game programming.
 
-> *"I'm a student... I just want to build things and get out alive."*
+> *“I'm a student... I just want to build things and get out alive.”*
 
-**Career direction:** database security, AI-assisted development (vibe-coding) and, in the long run, web design and game programming.
-
----
-
-## Education
+## `> EDUCATION & CURRENT STUDIES`
 
 | Program | Institution | Status |
 |---|---|---|
-| Systems Analysis and Development (SAD) | CEUB | In progress |
+| Systems Analysis and Development (ADS) | CEUB | In progress |
 
----
+Current areas of study include:
 
-## Current Courses
+- **Databases 2:** Oracle SQL, DDL/DML, joins, views, procedures, functions, audit triggers, exception handling, and metadata.
+- **Interface Development:** JavaScript, DOM manipulation, events, forms, and Git/GitHub workflows.
+- **Computer Networks:** networking fundamentals, mobile networks, 5G, OFDMA, and MIMO.
+- **Requirements Engineering:** 5W2H, BPMN (AS-IS/TO-BE), use cases, and empathy maps.
+- **Object-Oriented Programming:** Python, inheritance, abstract classes, class attributes, and modules.
 
-> 🟢 *Active files recovered from the archive:*
+## `> PROJECTS / QUEST LOG`
 
-| Course | What I'm learning and applying |
+### 01 · Clinic Management — Requirements & Process Analysis
+Group project for a multidisciplinary clinic covering reception, consultation, and billing.
+- Planning with **5W2H**.
+- **BPMN** models for current (AS-IS) and proposed (TO-BE) workflows.
+- Tools: Bizagi Modeler, Astah/Draw.io, and Figma.
+
+### 02 · gov.br Portal — UX/UI Design Thinking
+Group project exploring the Design Thinking process for the gov.br portal.
+- Research, problem definition, **personas**, and **user journeys**.
+- Designed a “Simplified Alternative Login” concept.
+- Two prototype versions with accessibility features, including contrast options and VLibras.
+- Usability-test plan and Markdown documentation.
+
+### 03 · Oracle Orders Database
+Database exercises using a model with customers, orders, products, salespeople, and inventory.
+- SQL queries with **joins**, plus INSERT and UPDATE operations.
+- Inventory view addressing inconsistent data and null values.
+- Audit trigger for inserts, updates, and deletes.
+- Procedure and function for email validation with exception handling.
+
+### 04 · Object-Oriented Programming in Python
+Practical exercises modeling class hierarchies.
+- Inheritance and **abstract classes** with Python's `abc` module.
+- Class attributes and methods, including instance counting.
+- Separation of class definitions and the main program.
+
+### 05 · Web Development with HTML & CSS
+Websites built as part of Web Systems Development coursework.
+- Semantic HTML with lists, tables, forms, and images.
+- CSS selectors, box model, **Flexbox**, **Grid**, positioning, and responsive layouts.
+
+### 06 · Library System — Requirements & Usability
+- Empathy map for the **Student** actor, covering reservations, group study rooms, and renewals.
+- Use-case specification using a standardized template.
+
+## `> TECH STACK`
+
+<p>
+  <img src="https://img.shields.io/badge/Python-090014?style=for-the-badge&logo=python&logoColor=22d3ee" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-090014?style=for-the-badge&logo=openjdk&logoColor=ec4899" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-090014?style=for-the-badge&logo=javascript&logoColor=facc15" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-090014?style=for-the-badge&logo=html5&logoColor=f97316" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-090014?style=for-the-badge&logo=css3&logoColor=38bdf8" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-090014?style=for-the-badge&logo=postgresql&logoColor=a78bfa" alt="SQL" />
+  <img src="https://img.shields.io/badge/Oracle-090014?style=for-the-badge&logo=oracle&logoColor=f87171" alt="Oracle" />
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-090014?style=for-the-badge&logo=github&logoColor=f0abfc" alt="Git and GitHub" />
+</p>
+
+| Area | Tools and practices |
 |---|---|
-| **Databases 2** | SQL in Oracle (DDL and DML), joins, views, procedures, functions, audit triggers, exception handling, data dictionary and metadata |
-| **Interface Development** | JavaScript, DOM manipulation, events, data input, conditionals, and hands-on labs with GitHub version control |
-| **Computer Networks** | Networking fundamentals, including mobile networks and 5G in Brazil (frequencies, spectrum auction, OFDMA and MIMO) |
-| **Requirements Engineering** | 5W2H, process modeling in BPMN (AS-IS and TO-BE), use case specification, empathy map |
-| **Object-Oriented Programming** | Python with inheritance, abstract classes (ABC), class attributes and methods, module organization |
+| Databases | Oracle SQL Developer, PostgreSQL, data modeling with brModelo |
+| Analysis & modeling | UML, BPMN, use cases, 5W2H, empathy maps |
+| UX/UI | Design Thinking, personas, user journeys, prototyping, accessibility |
+| Development | Python, Java, JavaScript, SQL, HTML, CSS |
+| Tools | Git/GitHub, VS Code, PyCharm, Figma, Bizagi Modeler, Markdown |
 
----
+### `> GITHUB TELEMETRY`
 
-## Academic Projects
-
-### 📁 File 01 · Needs Assessment and Requirements Engineering for Clinic Management
-Group project (Systems Analysis and Design course) for a multidisciplinary medical clinic, covering reception, consultation, and billing.
-- Planning with **5W2H**
-- **BPMN** modeling of the current flow (AS-IS) and the proposed automated flow (TO-BE)
-- **Tools:** Bizagi Modeler, Astah/Draw.io, Figma
-
-### 📁 File 02 · UX/UI Analysis of the gov.br Portal (Design Thinking)
-Group project that walks through the full Design Thinking cycle on the gov.br portal.
-- Research, problem definition, **personas**, and **user journeys**
-- Ideation and selection of the "Simplified Alternative Login" solution
-- **Two-version prototype**, with an evolving accessibility bar (A-/A+, high contrast, and VLibras)
-- **Usability test** plan with defined tasks and Markdown documentation on GitHub
-
-### 📁 File 03 · Orders Database in Oracle (BD Pedido)
-Series of activities on a physical model with customers, orders, products, salespeople, and inventory, developed in SQL Developer.
-- Queries with **joins** and INSERT and UPDATE operations
-- **Inventory view** that handles inconsistent data and null values
-- **Audit trigger** that logs inserts, updates, and deletes to a log table (with sequence), because every change leaves a trace
-- **Procedure and function** for email validation with exception handling
-
-### 📁 File 04 · Object-Oriented Programming in Python
-Practical exams modeling class hierarchies.
-- Inheritance and **abstract classes** with the `abc` module
-- Class attributes and methods, such as counting instantiated objects
-- Separation between the class module and the main program
-
-### 📁 File 05 · Web Development with HTML and CSS
-Websites built in the Web Systems Development course.
-- Semantic HTML with lists, tables, forms, and images
-- CSS with selectors, box model, **Flexbox**, **Grid**, positioning, and responsiveness
-
-### 📁 File 06 · Requirements and Usability of a Library System
-- **Empathy map** of the "Student" actor (book reservations, group study rooms, and renewals)
-- **Use case specification** from a standardized form
-
----
-
-## Technical Skills
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="46" height="46" alt="HTML" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="46" height="46" alt="CSS" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="46" height="46" alt="JavaScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="46" height="46" alt="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="46" height="46" alt="Java" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg" width="46" height="46" alt="Markdown" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" width="46" height="46" alt="PyCharm" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="46" height="46" alt="PostgreSQL" />
+<p>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Peter-Hubdev&layout=compact&langs_count=8&theme=dark&bg_color=090014&title_color=22d3ee&text_color=f0abfc&border_color=7e22ce" alt="Most used languages" />
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Oracle%20SQL%20Developer-0a0a0a?style=for-the-badge&logo=oracle&logoColor=22c55e" alt="SQL Developer" />
-  <img src="https://img.shields.io/badge/brModelo-0a0a0a?style=for-the-badge&labelColor=0a0a0a&color=166534" alt="brModelo" />
-  <img src="https://img.shields.io/badge/UML-0a0a0a?style=for-the-badge&labelColor=0a0a0a&color=166534" alt="UML" />
-</p>
-
-| Area | Technologies and practices |
-|---|---|
-| **Languages** | Python, Java, JavaScript, SQL, HTML, CSS |
-| **Databases** | Oracle (SQL Developer), PostgreSQL, modeling with brModelo |
-| **Modeling and requirements** | UML, BPMN, use cases, 5W2H, empathy map |
-| **UX/UI** | Design Thinking, personas, journeys, prototyping, accessibility |
-| **Tools** | Git/GitHub, VS Code, PyCharm, Markdown |
-
-### GitHub Stats
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Peter-Hubdev&layout=compact&langs_count=8&theme=dark&card_width=600&bg_color=0a0a0a&title_color=22c55e&text_color=d1fae5&border_color=14532d" alt="Most used languages" />
-</p>
-
----
-
-## Languages
+## `> LANGUAGES`
 
 | Language | Level |
 |---|---|
@@ -143,19 +127,15 @@ Websites built in the Web Systems Development course.
 | Spanish | Basic |
 | French | Basic |
 
----
+## `> CONTACT / OPEN CHANNEL`
 
-## Contact
-
-> 📼 *Send a signal before the battery dies.*
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=22c55e" alt="LinkedIn" /></a>
-  <a href="mailto:pedrocbarbosa27@gmail.com"><img src="https://img.shields.io/badge/E--mail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=22c55e" alt="E-mail" /></a>
-  <a href="https://github.com/Peter-Hubdev"><img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=22c55e" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/pcb_11io/"><img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=22c55e" alt="Instagram" /></a>
+<p>
+  <a href="https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/"><img src="https://img.shields.io/badge/LinkedIn-090014?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn" /></a>
+  <a href="mailto:pedrocbarbosa27@gmail.com"><img src="https://img.shields.io/badge/Email-090014?style=for-the-badge&logo=gmail&logoColor=ec4899" alt="Email" /></a>
+  <a href="https://github.com/Peter-Hubdev"><img src="https://img.shields.io/badge/GitHub-090014?style=for-the-badge&logo=github&logoColor=f0abfc" alt="GitHub" /></a>
+  <a href="https://www.instagram.com/pcb_11io/"><img src="https://img.shields.io/badge/Instagram-090014?style=for-the-badge&logo=instagram&logoColor=a78bfa" alt="Instagram" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:166534,45:052e16,100:000000&height=100&section=footer&text=%E2%97%8F%20END%20OF%20RECORDING&fontColor=86efac&fontSize=16&fontAlignY=70" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,45:7e22ce,100:090014&height=110&section=footer&text=END%20OF%20TRANSMISSION%20%E2%80%94%20SEE%20YOU%20IN%20THE%20GRID&fontColor=f0abfc&fontSize=16" alt="Cyberpunk footer" />
 </p>
