@@ -1,118 +1,130 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Pedro Cardoso Barbosa, ADS, CEUB" width="100%" />
+  <img src="assets/header.svg" alt="Pedro Cardoso Barbosa — ADS, CEUB" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=17&duration=3200&pause=1000&color=00FF41&center=true&vCenter=true&width=760&lines=CENA+01%3A+O+TERMINAL+ACORDA.;DADOS.+REQUISITOS.+INTERFACES.;ALVO%3A+WEB+%2F%2F+JOGOS+%2F%2F+SEGURANCA+DE+DADOS.;STATUS%3A+EM+TREINAMENTO." alt="Abertura" />
+</p>
+
+> *"Sabe o que separa um sistema amador de um sistema que aguenta o tranco no mundo real? Não é a cor do botão na tela. É o que acontece dentro do banco de dados quando ninguém está olhando."*
+
 ```text
-> IDENTIDADE ........... Pedro Cardoso Barbosa
-> CURSO ................ Análise e Desenvolvimento de Sistemas
-> INSTITUIÇÃO .......... CEUB
-> FOCO ................. banco de dados, requisitos, interfaces
-> DESTINO .............. web, jogos, segurança de dados
-> STATUS ............... em treinamento
+========================================================================
+  DOSSIÊ // ROLO 35MM · CÓPIA DE TRABALHO
+========================================================================
+  IDENTIDADE ........... Pedro Cardoso Barbosa
+  CURSO ................ Análise e Desenvolvimento de Sistemas
+  INSTITUIÇÃO .......... CEUB
+  FOCO ................. Banco de dados, requisitos, interfaces
+  DESTINO .............. Web, jogos, segurança de dados
+  STATUS ............... Em treinamento
+========================================================================
 ```
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## // IDENTIFICAÇÃO
+## CAPÍTULO I — O SUJEITO
 
-Sou estudante de Análise e Desenvolvimento de Sistemas no CEUB. Estou aprendendo a modelar dados, levantar requisitos e construir interfaces. Quero trabalhar com web e com jogos, e no momento estou tentando entender como um sistema guarda e protege informação de verdade.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** no **CEUB**. Meu trabalho atual gira em torno de três coisas: modelar dados sem deixar pontas soltas, arrancar requisitos reais de problemas confusos e construir interfaces que não testem a paciência de quem usa. Quero trabalhar com **web** e com **jogos** — e, no momento, estou obcecado em entender como um sistema guarda e protege informação de verdade.
 
-Fora da faculdade, gosto de desenhar e pintar, ler mangás, HQs e livros, jogar e ouvir música.
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-## // IDIOMAS
-
-| Idioma | Nível |
-|---|---|
-| Português | Fluente |
-| Inglês | Intermediário |
-| Espanhol | Básico |
-| Francês | Básico |
+Quando saio de cena e fecho o terminal, o roteiro muda: desenho e pinto, devoro mangás, HQs e livros, jogo e ouço música. Porque todo bom projeto precisa de repertório visual e uma trilha sonora decente.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## // STACK EM USO
+## CAPÍTULO II — DIALETOS
+
+| Idioma | Domínio | Frequência |
+| :--- | :--- | :--- |
+| **Português** | Fluente | `[ ██████████ ] NATIVO` |
+| **Inglês** | Intermediário | `[ ██████░░░░ ] EM CAMPO` |
+| **Espanhol** | Básico | `[ ███░░░░░░░ ] RADAR` |
+| **Francês** | Básico | `[ ███░░░░░░░ ] RADAR` |
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## CAPÍTULO III — O QUE TEM DENTRO DA MALETA
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-00D4FF?style=flat-square&labelColor=0B0F14&logo=python&logoColor=00D4FF" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-FFB000?style=flat-square&labelColor=0B0F14&logo=openjdk&logoColor=FFB000" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-FFB000?style=flat-square&labelColor=0B0F14&logo=javascript&logoColor=FFB000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML-00D4FF?style=flat-square&labelColor=0B0F14&logo=html5&logoColor=00D4FF" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-00D4FF?style=flat-square&labelColor=0B0F14&logo=css3&logoColor=00D4FF" alt="CSS" />
-  <img src="https://img.shields.io/badge/SQL-FF2E88?style=flat-square&labelColor=0B0F14" alt="SQL" />
-  <img src="https://img.shields.io/badge/Oracle-FF2E88?style=flat-square&labelColor=0B0F14&logo=oracle&logoColor=FF2E88" alt="Oracle" />
-  <img src="https://img.shields.io/badge/Git-FFB000?style=flat-square&labelColor=0B0F14&logo=git&logoColor=FFB000" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-00D4FF?style=flat-square&labelColor=0B0F14&logo=github&logoColor=00D4FF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Python-003B00?style=flat-square&labelColor=030503&logo=python&logoColor=00FF41" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-003B00?style=flat-square&labelColor=030503&logo=openjdk&logoColor=00FF41" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-003B00?style=flat-square&labelColor=030503&logo=javascript&logoColor=00FF41" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML-003B00?style=flat-square&labelColor=030503&logo=html5&logoColor=00FF41" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-003B00?style=flat-square&labelColor=030503&logo=css3&logoColor=00FF41" alt="CSS" />
+  <img src="https://img.shields.io/badge/SQL-003B00?style=flat-square&labelColor=030503&logo=databricks&logoColor=00FF41" alt="SQL" />
+  <img src="https://img.shields.io/badge/Oracle-003B00?style=flat-square&labelColor=030503&logo=oracle&logoColor=00FF41" alt="Oracle" />
+  <img src="https://img.shields.io/badge/Git-003B00?style=flat-square&labelColor=030503&logo=git&logoColor=00FF41" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-003B00?style=flat-square&labelColor=030503&logo=github&logoColor=00FF41" alt="GitHub" />
 </p>
 
-Uso Python e Java nas disciplinas de programação, JavaScript e HTML/CSS para interfaces, e SQL no Oracle com o SQL Developer. Modelo os sistemas com brModelo e diagramas UML.
+Sem mistério: **Python** e **Java** seguram a bronca nas disciplinas de programação; **JavaScript**, **HTML** e **CSS** dão forma às interfaces; e o **SQL no Oracle** (via SQL Developer) mantém a ordem nos dados. Antes de escrever a primeira linha, o plano passa pelo **brModelo** e por **diagramas UML**.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## // EM ESTUDO AGORA
+## CAPÍTULO IV — NO FOGO CRUZADO (EM ESTUDO AGORA)
 
-- **Banco de Dados 2:** SQL no Oracle, com DDL, DML, joins, views, procedures, functions, triggers e consultas ao dicionário de dados.
-- **Desenvolvimento de Interfaces:** JavaScript, manipulação do DOM, eventos, formulários e o fluxo de trabalho com Git e GitHub.
-- **Redes de Computadores:** fundamentos de redes e redes móveis, como 5G, OFDMA e MIMO.
+- **Banco de Dados 2:** SQL pesado no Oracle — DDL, DML, joins, views, procedures, functions, triggers e interrogatórios diretos ao dicionário de dados.
+- **Desenvolvimento de Interfaces:** JavaScript na veia, manipulação do DOM, eventos, formulários e disciplina no fluxo com Git e GitHub.
+- **Redes de Computadores:** fundamentos de redes e redes móveis, dissecando 5G, OFDMA e MIMO.
 - **Engenharia de Requisitos:** 5W2H, BPMN nos estados AS-IS e TO-BE, casos de uso e mapas de empatia.
-- **Programação Orientada a Objetos:** Python, herança, classes abstratas, atributos de classe e módulos.
+- **Programação Orientada a Objetos:** Python, herança, classes abstratas, atributos de classe e arquitetura em módulos.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## // PROJETOS E O QUE ELES ENSINARAM
+## CAPÍTULO V — SEIS HISTÓRIAS DE CÓDIGO E CONSEQUÊNCIA
 
-**01 · Clínica (em andamento)**
-Projeto em grupo para uma clínica multidisciplinar, cobrindo recepção, atendimento e faturamento. Usei 5W2H para planejar e BPMN para modelar o processo atual e o proposto.
-*Aprendizado:* um problema vago só vira requisito depois de mapear como o processo funciona hoje.
+### `ATO 01` · Clínica *(em andamento)*
+Projeto em grupo para uma clínica multidisciplinar, cobrindo da recepção ao faturamento. Entrei com **5W2H** para botar ordem no plano e **BPMN** para desenhar o processo atual e o proposto.
+> **A lição:** um problema vago só vira requisito de verdade depois que você mapeia como a bagunça funciona hoje.
 
-**02 · Banco de Pedidos (Oracle)**
-Atividades sobre clientes, pedidos, produtos, vendedores e estoque. Fiz INSERT, UPDATE e consultas com joins, criei uma view para dados inconsistentes e nulos, um trigger de auditoria para inserções, alterações e exclusões, e uma procedure com função para validar e-mails.
-*Aprendizado:* como joins combinam tabelas e como um trigger registra automaticamente o que acontece em outra tabela.
+### `ATO 02` · Banco de Pedidos (Oracle)
+Operação completa envolvendo clientes, pedidos, produtos, vendedores e estoque. `INSERT`, `UPDATE`, consultas com `JOIN`, uma `VIEW` para caçar dados inconsistentes e nulos, um `TRIGGER` de auditoria vigiando inserções, alterações e exclusões, e uma `PROCEDURE` com função para validar e-mails.
+> **A lição:** como joins costuram tabelas separadas e como um trigger dedura automaticamente cada movimento feito em outra tabela.
 
-**03 · POO em Python**
-Hierarquias de classes para exercícios práticos, com herança, classes abstratas e contagem de instâncias por atributo de classe. Também separei as classes dos programas principais em módulos.
-*Aprendizado:* a diferença entre o que pertence à classe e o que pertence a cada objeto.
+### `ATO 03` · POO em Python
+Hierarquias de classes montadas para exercícios práticos, usando herança, classes abstratas e contagem de instâncias via atributo de classe — tudo devidamente separado dos programas principais em módulos limpos.
+> **A lição:** a fronteira exata entre o que pertence à classe inteira e o que pertence a cada objeto isolado.
 
-**04 · Desenvolvimento Web**
-Projetos com HTML semântico e CSS responsivo: listas, tabelas, formulários, box model, Flexbox, Grid e posicionamento.
-*Aprendizado:* layout se resolve melhor entendendo o box model do que tentando ajustar pixel por pixel.
+### `ATO 04` · Desenvolvimento Web
+Projetos construídos com HTML semântico e CSS responsivo: listas, tabelas, formulários, box model, Flexbox, Grid e posicionamento sem gambiarra.
+> **A lição:** layout se resolve entendendo o box model na raiz, nunca empurrando pixel por pixel no desespero.
 
-**05 · Sistema de Biblioteca**
-Mapa de empatia do ator aluno e especificação de caso de uso seguindo um modelo padronizado.
-*Aprendizado:* escrever um caso de uso exige pensar no que o usuário faz, não só no que o sistema mostra.
+### `ATO 05` · Sistema de Biblioteca
+Mapa de empatia do ator aluno e especificação de caso de uso escrita dentro de um modelo rigoroso.
+> **A lição:** escrever um caso de uso exige entrar na cabeça do usuário e pensar no que ele faz — não só no que o sistema exibe na tela.
 
-**06 · UX do gov.br (em andamento)**
-Projeto em grupo com Design Thinking para encontrar problemas de usabilidade no portal gov.br. Pesquisa, personas, jornadas e ideação estão prontas, e faltam as etapas finais.
-*Aprendizado:* o problema que a equipe acha que existe nem sempre é o que os usuários realmente enfrentam.
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-## // PRÓXIMOS PASSOS
-
-- Segurança em banco de dados: permissões, auditoria e boas práticas no Oracle.
-- Web design e interfaces mais elaboradas, com foco em acessibilidade.
-- Programação de jogos, começando pelos fundamentos de lógica e orientação a objetos.
-- Vibe coding: montar pequenos projetos com apoio de ferramentas de IA, mas entender cada trecho antes de aceitar.
+### `ATO 06` · UX do gov.br *(em andamento)*
+Investigação em grupo usando **Design Thinking** para expor falhas de usabilidade no portal gov.br. Pesquisa, personas, jornadas e ideação já estão na mesa; faltam os atos finais.
+> **A lição:** o problema que a equipe jura que existe quase nunca é o problema que os usuários enfrentam na vida real.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## // REGISTRO
+## CAPÍTULO VI — A LISTA (PRÓXIMOS PASSOS)
+
+1. **Segurança em banco de dados:** permissões, auditoria e boas práticas no Oracle — trancar as portas antes que alguém tente arrombar.
+2. **Web design e interfaces mais elaboradas:** estética afiada com foco real em acessibilidade.
+3. **Programação de jogos:** começar pelos fundamentos de lógica e orientação a objetos para tirar mundos do papel.
+4. **Vibe coding com critério:** usar ferramentas de IA para acelerar pequenos projetos, mas inspecionar cada linha como quem confere o pente antes de entrar em cena.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## CAPÍTULO VII — CAIXA-PRETA
 
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Peter-Hubdev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Peter-Hubdev&layout=compact&langs_count=8&bg_color=030503&title_color=00FF41&text_color=A8FFB8&icon_color=00FF41&border_color=008F11&border_radius=2" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## // CONTATO
+## CRÉDITOS FINAIS — CONTATO
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/"><img src="https://img.shields.io/badge/LinkedIn-00D4FF?style=flat-square&labelColor=0B0F14&logo=linkedin&logoColor=00D4FF" alt="LinkedIn" /></a>
-  <a href="mailto:pedrocbarbosa27@gmail.com"><img src="https://img.shields.io/badge/E--mail-FFB000?style=flat-square&labelColor=0B0F14&logo=gmail&logoColor=FFB000" alt="E-mail" /></a>
-  <a href="https://github.com/Peter-Hubdev"><img src="https://img.shields.io/badge/GitHub-FF2E88?style=flat-square&labelColor=0B0F14&logo=github&logoColor=FF2E88" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/"><img src="https://img.shields.io/badge/LINKEDIN-003B00?style=flat-square&labelColor=030503&logo=linkedin&logoColor=00FF41" alt="LinkedIn" /></a>
+  <a href="mailto:pedrocbarbosa27@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-003B00?style=flat-square&labelColor=030503&logo=gmail&logoColor=00FF41" alt="E-mail" /></a>
+  <a href="https://github.com/Peter-Hubdev"><img src="https://img.shields.io/badge/GITHUB-003B00?style=flat-square&labelColor=030503&logo=github&logoColor=00FF41" alt="GitHub" /></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<p align="center"><sub><code>SISTEMA ONLINE</code></sub></p>
+<p align="center">
+  <sub><code>ESCRITO, MODELADO E CODADO POR PEDRO CARDOSO BARBOSA // SISTEMA ONLINE</code></sub>
+</p>
