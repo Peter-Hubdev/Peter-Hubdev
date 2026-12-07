@@ -67,9 +67,9 @@ Data and process modeling with **Lucidchart** and **brModelo**.
 
 ## GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=Peter-Hubdev&show_icons=true&hide_border=true&title_color=0B5C8F&icon_color=2E9E3A&text_color=1B3A4B&bg_color=EAF8FF&ring_color=2FA4E7" alt="GitHub stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Peter-Hubdev&layout=compact&hide_border=true&title_color=0B5C8F&text_color=1B3A4B&bg_color=EAF8FF" alt="Most used languages" />
+![Followers](https://img.shields.io/github/followers/Peter-Hubdev?label=Followers&style=plastic&logo=github&logoColor=white&color=2FA4E7)
+![Stars on GITHUBPAGES](https://img.shields.io/github/stars/Peter-Hubdev/GITHUBPAGES?label=Stars%20%28GITHUBPAGES%29&style=plastic&color=3E9B12)
+![Top language](https://img.shields.io/github/languages/top/Peter-Hubdev/GITHUBPAGES?label=Top%20language&style=plastic&color=F80000)
 
 ---
 
